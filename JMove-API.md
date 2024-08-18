@@ -103,10 +103,9 @@ CSRM 实现了一套可自由切换的抽象化移动接口 (**JMove**)
 
 
 
-* JMoveRevOn (CT Only) (Dev Only)
-* JMoveRevOff (CT Only) (Dev Only)
+* JMoveRev (CT Only) (Dev Only)
 
-翻转\复原玩家的速度，同时 Swap RMove 使得玩家移动操作反向。
+翻转玩家的速度，同时 Swap RMove 使得玩家移动操作反向。
 
 不会立即刷新速度。如果需要立即刷新请调用 `NowMovementStatus`
 
